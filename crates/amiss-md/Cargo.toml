@@ -9,7 +9,7 @@ exclude.workspace = true
 
 [dependencies]
 amiss-wire = { path = "../amiss-wire", version = "0.36.0" }
-linkify = "0.11"
+linkify = "0.12"
 markdown = "1"
 pulldown-cmark = { version = "0.13.4", default-features = false }
 
